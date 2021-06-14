@@ -65,3 +65,4 @@ ngs-tow-lines.png: top PDF page title bar logo
 - Gene Panels 
 - Permissions 
 - Clinical Tests 
+See this [documentation section](https://answer-wiki.readthedocs.io/en/latest/admin.html)
