@@ -1,7 +1,7 @@
 # Installation:
 
 Answer consists of two main blocks:
-- frontend (MySQL, Tomcat)
+- frontend (MySQL, Java, Tomcat)
 - backend (MongoDB, Python, nginx)
 
 ### Frontend installation:
@@ -10,6 +10,7 @@ Answer consists of two main blocks:
 - Create a new schema and import the following database template [SQL zipped file](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/answer_template.zip)
 - The template database has a few dummy user accounts setup and all the supporting data to use the lookup tool.
 - You will need to match tokens and urls to your server's configuration (see customization section)
+- Install Java 8+ (not tested on Java 9+)
 - Install Tomcat 8.5+
 - Create a directory structure in `/opt/answer/`
 - Copy/paste files from [dir_structure](https://github.com/medforomics/Answer_DB_and_Web_App/tree/master/dir_structure/opt/answer)
