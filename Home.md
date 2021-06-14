@@ -24,5 +24,5 @@ The platform allows users to
 
 ## Loading a Case
 
-
+## [Application Usage](https://answer-wiki.readthedocs.io/en/latest/)
 
