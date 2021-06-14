@@ -9,12 +9,12 @@ Answer consists of two main blocks:
 - Install MySQL 5.7+
 - Create a new schema and import the following database template [SQL zipped file](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/answer_template.zip)
 - The template database has a few dummy user accounts setup and all the supporting data to use the lookup tool.
-- You will need to match tokens and urls to your server's configuration (see [configuration/customization:](#Configuration/Customization:) section)
+- You will need to match tokens and urls to your server's configuration (see [Configuration/Customization](#Configurationcustomization) section)
 - Install Java 8+ (not tested on Java 9+)
 - Install Tomcat 8.5+
 - Create this directory structure on your sever: `/opt/answer/`
 - Copy/paste files from [dir_structure](https://github.com/medforomics/Answer_DB_and_Web_App/tree/master/dir_structure/opt/answer) in `/opt/answer/`
-- You will need to add the database details and other credential information in `/opt/answer/conf/` (see [configuration/customization:](#Configuration/Customization:) section)
+- You will need to add the database details and other credential information in `/opt/answer/conf/` (see [Configuration/Customization](#Configurationcustomization) section)
 - Copy the web application [Answer.war](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/Answer.war) to your Tomcat webapps directory (eg. /opt/tomcat/webapps/)
 
 ### Configuration/Customization:
