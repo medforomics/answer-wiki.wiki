@@ -18,7 +18,7 @@ The platform allows users to
 - Copy Number Alteration Coverage and B-Allele Frequency Plots
  
 
-## Deployment
+## [Deployment](Installation)
 
 ## [Data Inputs](Input-Files)
 
