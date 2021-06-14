@@ -24,7 +24,7 @@ Supporting files, description of directories and templates are in this [reposito
 
 #### In `/opt/answer/conf`: 
 
-application-template.properties: DO NOT SHARE THIS FILE! It’s where all modifications to customize Answer are. Modify the file to save all credentials (database, ldap, etc), api keys, application settings (eg. prod vs. dev), login type (ldap, vs local), institution name and application urls. Save this file to /opt/answer/conf/answer.properties 
+answer.properties: DO NOT SHARE THIS FILE! It’s where all modifications to customize Answer are. Modify the file to save all credentials (database, ldap, etc), api keys, application settings (eg. prod vs. dev), login type (ldap, vs local), institution name and application urls. Save this file to /opt/answer/conf/answer.properties 
 
 answer-static-api.properties: links to external APIs. Should not be modified. Save this file to `/opt/answer/conf/` 
 
@@ -32,17 +32,17 @@ answer-file-paths.properties: Path to static resources (images, fonts, etc). Unl
 
 #### In `/opt/answer/utils/pdf`: 
 
-Address.txt: address of your institution + main person responsible for the cancer tests. Top left corner of the PDF.  
+Address.txt: address of your institution + main person responsible for the cancer tests. This information is used in the top left corner of the PDF report.  
 
  
 #### In MySQL: 
 
-API token: use your own token to make sure nobody else can use the following end points: 
+API token: set your own token to make sure nobody else can use the following end points: 
 
     UPDATE `answer_db`.`token` SET `token` = <{token: }> WHERE `type` = 'parse-mda'; 
     UPDATE `answer_db`.`token` SET `token` = <{token: }> WHERE `type` = 'update-genie'; 
     UPDATE `answer_db`.`token` SET `token` = <{token: }> WHERE `type` = 'dev-login'; 
- 
+Unless you intent to update genie to the latest database on your own (beyond the scope of this documentation), the other end points are for legacy purposes and leaving the tokens empty won't affect the application. 
 
 For logos in the application and in the PDF, copy your own images in the paths below, keep aspect ratio when possible. File names must remain the same. Original images can be found on git in webapp/Answer/WebContent/resources/images: 
 
