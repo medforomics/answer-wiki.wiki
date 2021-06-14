@@ -9,17 +9,17 @@ Answer consists of two main blocks:
 - Install MySQL 5.7+
 - Create a new schema and import the following database template [SQL zipped file](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/answer_template.zip)
 - The template database has a few dummy user accounts setup and all the supporting data to use the lookup tool.
-- You will need to match tokens and urls to your server's configuration (see customization section)
+- You will need to match tokens and urls to your server's configuration (see [configuration/customization:](#Configuration/Customization:) section)
 - Install Java 8+ (not tested on Java 9+)
 - Install Tomcat 8.5+
-- Create a directory structure in `/opt/answer/`
-- Copy/paste files from [dir_structure](https://github.com/medforomics/Answer_DB_and_Web_App/tree/master/dir_structure/opt/answer)
-- You will need to add the database and other credential information in `/opt/answer/conf/` (see customization section)
+- Create this directory structure on your sever: `/opt/answer/`
+- Copy/paste files from [dir_structure](https://github.com/medforomics/Answer_DB_and_Web_App/tree/master/dir_structure/opt/answer) in `/opt/answer/`
+- You will need to add the database details and other credential information in `/opt/answer/conf/` (see [configuration/customization:](#Configuration/Customization:) section)
 - Copy the web application [Answer.war](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/Answer.war) to your Tomcat webapps directory (eg. /opt/tomcat/webapps/)
 
-### Customization:
+### Configuration/Customization:
 
-This section describes how to customize Answer for your institution (own logo, address, titles, credentials, file paths, etc) 
+This section describes how to configure and customize Answer for your institution (own logo, address, titles, credentials, file paths, etc) 
 Supporting files, description of directories and templates are in this [repository](https://github.com/medforomics/Answer_DB_and_Web_App/tree/master/webapp/Answer/external-resources)
 
 #### In `/opt/answer/conf`: 
@@ -35,7 +35,7 @@ answer-file-paths.properties: Path to static resources (images, fonts, etc). Unl
 Address.txt: address of your institution + main person responsible for the cancer tests. This information is used in the top left corner of the PDF report.  
 
  
-#### In MySQL: 
+#### In MySQL (Optional): 
 
 API token: set your own token to make sure nobody else can use the following end points: 
 
