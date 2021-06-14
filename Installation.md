@@ -7,7 +7,8 @@ Answer consists of two main blocks:
 ### Installing the Frontend:
 
 - Install MySQL 5.7+
-- Create a new schema and import the following database template [SQL zipped file](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/answer_template.zip)
+- Create a database user with read and update access. You will need to use those credentials in `answer.properties` (see [Configuration/Customization](#Configurationcustomization) section)
+- Create a new schema (eg. "answer") and import the following database template [SQL zipped file](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/answer_template.zip)
 - The template database has a few dummy user accounts setup and all the supporting data to use the lookup tool.
 - You will need to match tokens and urls to your server's configuration (see [Configuration/Customization](#Configurationcustomization) section)
 - Install Java 8+ (not tested on Java 9+)
