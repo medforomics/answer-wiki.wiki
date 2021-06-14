@@ -5,8 +5,7 @@
 ## Data Files
 
 - VCF File for all samples (Tumor/Normal)
-
-Special Variables in the INFO field (most of optional)
+- Special Variables in the INFO field (most of optional)
   - ANN: SNPEff Annotation
   - DP: Tumor Read Depth (not optional)
   - AF: Tumor Mutational Allele Frequency (not optional)
@@ -18,8 +17,6 @@ Special Variables in the INFO field (most of optional)
   - GNOMAD_AF: GNOMAD POPMAX
   - GNOMAD_HG19_VARIANT: chr-pos-ref-alt to link to GNOMAD website
   - GNOMAD_HOM: Number of homozygous samples in GNOMAD
-
-Description of special things here
 
 - CNV Files
   - CNR: Bait Coverage Files (example.answerplot.cnr)
