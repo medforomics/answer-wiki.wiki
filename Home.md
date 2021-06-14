@@ -20,7 +20,7 @@ The platform allows users to
 
 ## Deployment
 
-## Data Inputs
+## [Data Inputs](Input-Files)
 
 ## Loading a Case
 
