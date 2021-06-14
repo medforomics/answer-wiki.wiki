@@ -14,6 +14,7 @@ Answer consists of two main blocks:
 - Install Java 8+ (not tested on Java 9+)
 - Install Tomcat 8.5+
 - Create this directory structure on your sever: `/opt/answer/`
+- :warning: All files in `/opt/answer` should be readable by the service running Tomcat. If you are using a shared server, make sure only authorized users can read and modify files in `/opt/answer/conf/` because ALL your credentials are stored in `answer.properties`
 - Copy/paste files from [dir_structure](https://github.com/medforomics/Answer_DB_and_Web_App/tree/master/dir_structure/opt/answer) in `/opt/answer/`
 - You will need to add the database details and other credential information in `/opt/answer/conf/` (see [Configuration/Customization](#Configurationcustomization) section)
 - Copy the web application [Answer.war](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/Answer.war) to your Tomcat webapps directory (eg. /opt/tomcat/webapps/)
