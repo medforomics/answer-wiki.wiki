@@ -46,19 +46,19 @@ API token: set your own token to make sure nobody else can use the following end
     UPDATE `answer_db`.`token` SET `token` = <{token: }> WHERE `type` = 'dev-login'; 
 Unless you intent to update genie to the latest database on your own (beyond the scope of this documentation), the other end points are for legacy purposes and leaving the tokens empty won't affect the application. 
 
-For logos in the application and in the PDF, copy your own images in the paths below, keep aspect ratio when possible. File names must remain the same. Original images can be found on git in webapp/Answer/WebContent/resources/images: 
+For logos in the application and in the PDF, copy your own images in the paths below, keep aspect ratio when possible. File names must remain the same. Original images can be found in [this repository](https://github.com/medforomics/Answer_DB_and_Web_App/tree/master/webapp/Answer/WebContent/resources/images) 
 
 #### In `/opt/answer/links/media/`: 
 
-Im5.png: home page title bar logo 
+`Im5.png`: home page title bar logo 
 
-ngs-tow-lines.png: home page title bar logo 
+`ngs-tow-lines.png`: home page title bar logo 
 
 #### In `/opt/answer/utils/pdf/`: 
 
-Im5.png: top PDF page title bar logo 
+`Im5.png`: top PDF page title bar logo 
 
-ngs-tow-lines.png: top PDF page title bar logo 
+`ngs-tow-lines.png`: top PDF page title bar logo 
 
 
 #### In Answer (website), an admin should add/remove/edit: 
