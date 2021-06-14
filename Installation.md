@@ -4,7 +4,7 @@ Answer consists of two main blocks:
 - frontend (MySQL, Java, Tomcat)
 - backend (MongoDB, Python, nginx)
 
-### Frontend installation:
+### Installing the Frontend:
 
 - Install MySQL 5.7+
 - Create a new schema and import the following database template [SQL zipped file](https://github.com/medforomics/Answer_DB_and_Web_App/blob/master/answer_template.zip)
